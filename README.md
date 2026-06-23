@@ -1,19 +1,22 @@
-# Task Manager
+# Full-Stack Blog With Auth
 INTERN ID: CITS1980
-A task management application with user authentication and task tracking.
+A full-stack web application built with Node.js, Express.js, PostgreSQL, EJS and Bootstrap. It includes user authentication and allows users to manage their content securely.
 
 ## Features
-- Register and login
-- Session authentication
-- Add tasks
-- Edit tasks
-- Delete tasks
-- Mark tasks as completed
-- Search tasks
+
+- User registration and login
+- Password hashing with bcrypt
+- Session-based authentication
+- Create posts/tasks
+- Edit posts/tasks
+- Delete posts/tasks
+- Search functionality
+- Mark items as completed
 - Priority levels
-- Bootstrap UI
+- Responsive Bootstrap UI
 
 ## Tech Stack
+
 - Node.js
 - Express.js
 - PostgreSQL
@@ -29,6 +32,13 @@ npm install
 nodemon app.js
 ```
 
+## Database
+
+PostgreSQL
+
+## Author
+
+Harshvardhan Padul
 Author: Harshvardhan Padul
 
 ## Author
